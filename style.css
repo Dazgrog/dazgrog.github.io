@@ -39,7 +39,7 @@ section h1{
 }
 
 /* Mobile logo */
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 360px) {
 	.nav-title{
 		margin-top:0px;
 	}
@@ -50,7 +50,7 @@ section h1{
 }
 	
 /* Desktop */
-@media only screen and (min-width: 768px) {
+@media only screen and (min-width: 360px) {
 	.navbar {
 		border-radius:10px;
 		align-items: center;       
