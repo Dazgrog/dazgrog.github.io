@@ -38,19 +38,17 @@ section h1{
 	color:#4682B4;
 }
 
-/* Mobile logo */
-@media only screen and (max-width: 360px) {
-	.nav-title{
-		margin-top:0px;
-	}
-	.nav-logo{
-		position:absolute;
-		margin-top:-30
-	}
+.nav-title{
+	margin-top:0px;
+}
+
+.nav-logo{
+	position:absolute;
+	margin-top:-30
 }
 	
 /* Desktop */
-@media only screen and (min-width: 360px) {
+@media only screen and (min-width: 500px) {
 	.navbar {
 		border-radius:10px;
 		align-items: center;       
