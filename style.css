@@ -52,10 +52,10 @@ section h1{
 }
 
 @media only screen and (max-width: 499px) {
-.nav-logo{
-	position:absolute;
-	margin-top:-30px
-}
+	.nav-logo{
+		position:absolute;
+		margin-top:-30px
+	}
 }
 	
 /* Desktop */
@@ -77,3 +77,4 @@ section h1{
 	.nav-links a {
 		padding: 11px 12px;
 	}
+}
