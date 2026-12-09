@@ -23,6 +23,7 @@ body{
 .nav-title{
 	text-align: center;
 	color: white;
+	margin-top:0px;
 }
 
 .nav-logo {
@@ -45,10 +46,6 @@ section{
 section h1{
 	text-align: center;
 	color:#4682B4;
-}
-
-.nav-title{
-	margin-top:0px;
 }
 
 @media only screen and (max-width: 499px) {
