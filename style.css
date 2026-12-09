@@ -1,28 +1,28 @@
 /*Save typing font details each time*/
 @font-face {
     font-family: 'Nunito Sans';
-    src: url('fonts/nunito-sans-300.woff2') format('woff2');
+    src: url('fonts/nunito-sans-300-normal.woff2') format('woff2');
     font-weight: 300;
     font-display: swap;
 }
 
 @font-face {
     font-family: 'Nunito Sans';
-    src: url('fonts/nunito-sans-400.woff2') format('woff2');
+    src: url('fonts/nunito-sans-400-normal.woff2') format('woff2');
     font-weight: 400;
     font-display: swap;
 }
 
 @font-face {
     font-family: 'Nunito Sans';
-    src: url('fonts/nunito-sans-600.woff2') format('woff2');
+    src: url('fonts/nunito-sans-600-normal.woff2') format('woff2');
     font-weight: 600;
     font-display: swap;
 }
 
 @font-face {
     font-family: 'Nunito Sans';
-    src: url('fonts/nunito-sans-700.woff2') format('woff2');
+    src: url('fonts/nunito-sans-700-normal.woff2') format('woff2');
     font-weight: 700;
     font-display: swap;
 }
