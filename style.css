@@ -1,48 +1,84 @@
+/*Mobile*/
 body{
-  font-family: 'Nunito Sans', sans-serif;
-}
-.navbar {
-  border-radius:10px;
-  align-items: center;        /* makes logo height match right column height */
-  background-color: #4682B4;
-  padding: 10px 10px;
-  height:45px;
-  color: white;
+	font-family: 'Nunito Sans', sans-serif;
 }
 
-/* Centered title */
-.nav-title {
-  font-size: 14px;
-  margin: -4px 0 -11px 0;
-  text-align: center;
-  color: white;
-}
-.bottom-row {
-  display:flex; /*This stacks all child elements by columns*/
+.nav-bar{
+	background-color: #4682B4;
+	border-radius:0.635rem;
+	color: white;
+	align-items: center;
+	padding: 0.625rem;
 }
 
-.logo {
-  height: 40px;            
+.nav-title{
+	text-align: center;
+	color: white;
 }
 
-/* Links under title, left-aligned */
+.nav-logo {
+	height: 2.5rem;
+}
+
 .nav-links {
-  display: flex;
-  justify-content: flex-start; /* left align */
+	text-align: center;
 }
 
 .nav-links a {
-  font-size:small;
-  text-decoration: none;
-  color: white;
-  font-weight: 200;
-  padding: 20px 12px;
+	text-decoration: none;
+	color: white;
 }
 
 section{
-  padding: 10px 10px;
+	padding: 10px 10px;
 }
 
 section h1{
-  text-align: center;
+	text-align: center;
+	color:#4682B4;
 }
+
+/* Mobile logo */
+@media only screen and (max-width: 768px) {
+	.nav-title{
+		margin-top:0px;
+	}
+	.nav-logo{
+		position:absolute;
+		margin-top:-30
+	}
+}
+	
+/* Desktop */
+@media only screen and (min-width: 768px) {
+	.navbar {
+		border-radius:10px;
+		align-items: center;       
+		padding: 10px 10px;
+		height:45px;
+	}
+
+	/* Centered title */
+	.nav-title {
+		font-size: 0.875rem;
+		margin: -4px 0 -11px 0;
+	}
+
+	.bottom-row {
+		display:flex; /*This stacks all child elements by rows*/
+	}
+
+	.nav-links {
+		display: flex;
+		justify-content: flex-start; /* left align */
+	}
+
+	.logo{
+		height:40px;
+	}
+
+	.nav-links a {
+		font-size:small;
+		font-weight: 200;
+		padding: 11px 12px;
+	}
