@@ -48,7 +48,7 @@ section h1{
 	color:#4682B4;
 }
 
-@media only screen and (max-width: 499px) {
+@media only screen and (max-width: 500px) {
 	.nav-logo{
 		position:absolute;
 		margin-top:-30px;
