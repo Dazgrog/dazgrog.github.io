@@ -1,0 +1,49 @@
+/* Navbar: two columns */
+
+header{
+  font-family: 'Nunito Sans', sans-serif;
+}
+.navbar {
+  border-radius:10px;
+  display: flex;
+  align-items: center;        /* makes logo height match right column height */
+  background-color: #4682B4;
+  padding: 10px 10px;
+  color: white;
+}
+
+/* Logo on the left */
+.logo {
+  height: 40px;              /* adjust as needed */
+  margin-right: 30px;
+}
+
+/* Right column: title + links stacked */
+.right-column {
+  display: flex;
+  flex-direction: column;     /* stack title over links */
+  justify-content: center;    /* vertically center the stack */
+  flex: 1;
+}
+
+/* Centered title */
+.nav-title {
+  font-size: 10px;
+  margin: -4px 0 -9px 0;
+  text-align: center;
+  color: white;
+}
+
+/* Links under title, left-aligned */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start; /* left align */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 400;
+  padding: 15px 12px;
+}
