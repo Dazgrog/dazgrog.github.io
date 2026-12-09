@@ -12,6 +12,7 @@ body{
 	font-family: 'Nunito Sans', sans-serif;
 }
 
+@media only screen and (max-width: 500px) {
 .bottom-row{
 	display: grid;
     grid-template-columns: 3rem 1fr 3rem;
@@ -67,8 +68,6 @@ section h1{
 	text-align: center;
 	color:#4682B4;
 }
-
-@media only screen and (max-width: 500px) {
 }
 	
 /* Desktop */
