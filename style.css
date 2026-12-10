@@ -7,24 +7,47 @@
     font-display: swap;
 }
 
-/*Mobile*/
+/*Accross all*/
 body{
 	font-family: 'Nunito Sans', sans-serif;
 }
 
+.nav-bar{
+	background-color: #4682B4;
+	color: white;
+	border-radius:0.635rem;
+	padding: 0.625rem;
+}
+.nav-logo {
+	height: 2.5rem;
+}
+section{
+	padding: 10px 10px;
+}
+
+section h1{
+	text-align: center;
+	color:#4682B4;
+}
+
+.nav-links a {
+	text-decoration: none;
+	color: white;
+	padding: 11px 12px;
+}
+
+
+/*Mobile*/
 @media only screen and (max-width: 500px) {
-.bottom-row{
+	
+.nav-grid{
 	display: grid;
     grid-template-columns: 3rem 1fr 3rem;
     grid-template-rows: auto auto;
     align-items: center;	
 }
 .nav-bar{
-	background-color: #4682B4;
-	border-radius:0.635rem;
-	color: white;
 	align-items: center;
-	padding: 0.625rem;
 }
 
 .nav-title{
@@ -37,7 +60,6 @@ body{
 }
 
 .nav-logo {
-	height: 2.5rem;
 	grid-column: 1;
     grid-row: 1 / 3;
     justify-self: center;
@@ -52,41 +74,28 @@ body{
     grid-row: 2;
     display: flex;
     justify-content: center;
-    gap: 15px;
 }
 
-.nav-links a {
-	text-decoration: none;
-	color: white;
-}
-
-section{
-	padding: 10px 10px;
-}
-
-section h1{
-	text-align: center;
-	color:#4682B4;
-}
 }
 	
 /* Desktop */
-@media only screen and (min-width: 500px) {
-	/* Centered title */
-	.nav-title {
-		font-size: 0.875rem;
-		margin: -4px 0 -11px 0;
+@media only screen and (width > 500px) {
+
+	.nav-grid{
+		display:flex;
+		position: relative;
+		align-items: center;
 	}
 
-	.bottom-row {
-		display:flex; /*This stacks all child elements by rows*/
+	.nav-title {
+		position: absolute;
+		left: 50%;
+		top:-5%;
+		transform: translateX(-50%);
+		margin: 0;
 	}
 
 	.nav-links {
-		display: flex;
-		justify-content: flex-start; /* left align */
-	}
-	.nav-links a {
-		padding: 11px 12px;
+		position: absolute;
 	}
 }
